@@ -1,6 +1,7 @@
 ---
 slug: ko-kr
 title: "GitHub Copilot 워크숍"
+description: "학습 목표와 깊이에 맞는 GitHub Copilot 워크숍을 선택합니다."
 authors:
   - geektrainer
 lastUpdated: 2026-09-28

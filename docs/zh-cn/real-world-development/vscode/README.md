@@ -1,6 +1,7 @@
 ---
 slug: zh-cn/real-world-development/vscode
 title: "VS Code"
+description: "使用 Copilot Chat 智能体模式、MCP、自定义智能体和 VS Code 工作流，在 Tailspin Toys 中规划、构建、测试并交付筛选功能。"
 authors:
   - geektrainer
 lastUpdated: 2026-06-30
